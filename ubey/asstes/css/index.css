@@ -1,0 +1,75 @@
+    
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f6fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header.navbar {
+      background-color: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      padding: 40px 10px;
+    }
+
+    /* Card container */
+    .card-container {
+      display: flex;
+      max-width: 900px;
+      width: 100%;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      overflow: hidden;
+    }
+
+    .card-left, .card-right {
+      flex: 1;
+      padding: 30px;
+      min-width: 250px;
+    }
+
+    .card-left {
+      border-right: 1px solid #eee;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 10px;
+    }
+
+    .tabs button {
+      flex: 1;
+    }
+
+    .social-icons i {
+      font-size: 1.3rem;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+
+    .small-muted {
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+
+    .fade { opacity: 0; transform: translateY(10px); transition: 0.3s; }
+    .fade.show { opacity: 1; transform: translateY(0); }
+
+    @media(max-width: 800px){
+      .card-container { flex-direction: column; }
+      .card-left { border-right: none; border-bottom: 1px solid #eee; }
+    }
